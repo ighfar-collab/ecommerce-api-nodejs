@@ -26,38 +26,6 @@ Swagger
 mysql2
 dotenv
 
-📂 Project Structure
-ecommerce-api/
-│
-├── src/
-│ ├── controllers/
-│ │ ├── authController.js
-│ │ ├── productController.js
-│ │ ├── cartController.js
-│ │ └── orderController.js
-│ │
-│ ├── routes/
-│ │ ├── authRoutes.js
-│ │ ├── productRoutes.js
-│ │ ├── cartRoutes.js
-│ │ └── orderRoutes.js
-│ │
-│ ├── middleware/
-│ │ ├── authMiddleware.js
-│ │ ├── adminMiddleware.js
-│ │ └── upload.js
-│ │
-│ ├── config/
-│ │ ├── db.js
-│ │ └── swagger.js
-│ │
-│ └── app.js
-│
-├── uploads/
-├── .env
-├── package.json
-└── README.md
-
 ⚙️ Installation
 Clone Repository
 git clone https://github.com/username/ecommerce-api.git
